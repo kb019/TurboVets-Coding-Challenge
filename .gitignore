@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Angular
+.angular/
+
+# NX
+.nx/
+.cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Database
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+data/
+
+# Logs
+*.log
+logs/
+
+# Coverage
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.idea/
+*.suo
+*.user
+
+# Assessment PDFs
+*.pdf

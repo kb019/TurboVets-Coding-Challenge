@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\96110\\\\Documents\\\\Projects\\\\Turbovets-Coding_Challenge\\\\apps\\\\api\\\\src\\\\app\\\\rbac\" | ForEach-Object { $_.FullName })",
+      "Bash(npx tsc *)",
+      "Bash(git -C \"C:\\\\Users\\\\96110\\\\Documents\\\\Projects\\\\Turbovets-Coding_Challenge\" status)",
+      "Bash(git -C \"C:\\\\Users\\\\96110\\\\Documents\\\\Projects\\\\Turbovets-Coding_Challenge\" config --global --add safe.directory \"C:/Users/96110/Documents/Projects/Turbovets-Coding_Challenge\")",
+      "Bash(git -C \"C:\\\\Users\\\\96110\\\\Documents\\\\Projects\\\\Turbovets-Coding_Challenge\" diff --name-only)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\96110\\\\Documents\\\\Projects\\\\Turbovets-Coding_Challenge\" -Depth 1 | Where-Object {$_.Extension -eq \".json\"} | Select-Object FullName)",
+      "PowerShell($pkg = Get-Content \"C:\\\\Users\\\\96110\\\\Documents\\\\Projects\\\\Turbovets-Coding_Challenge\\\\package.json\" -Raw | ConvertFrom-Json; $pkg.scripts)",
+      "PowerShell(cd \"C:\\\\Users\\\\96110\\\\Documents\\\\Projects\\\\Turbovets-Coding_Challenge\"; $proc = Start-Process -FilePath \"node\" -ArgumentList \"dist/apps/api/apps/api/src/main.js\" -RedirectStandardOutput \"C:\\\\Temp\\\\api-out.txt\" -RedirectStandardError \"C:\\\\Temp\\\\api-err.txt\" -PassThru -NoNewWindow; Start-Sleep -Seconds 10; Get-Content \"C:\\\\Temp\\\\api-out.txt\" -ErrorAction SilentlyContinue; Write-Host \"---STDERR---\"; Get-Content \"C:\\\\Temp\\\\api-err.txt\" -ErrorAction SilentlyContinue; $proc.Kill\\(\\))",
+      "PowerShell(Get-NetTCPConnection *)",
+      "Bash(Get-Content package.json)",
+      "Bash(Select-String -Pattern \"chroma\")",
+      "Bash(npx nx *)",
+      "Bash(dir \"C:\\\\Users\\\\96110\\\\Documents\\\\Projects\\\\Turbovets-Coding_Challenge\" /b)",
+      "Bash(npm run *)",
+      "Bash(npx jest *)",
+      "PowerShell(Get-ChildItem -Force \"C:\\\\Users\\\\96110\\\\Documents\\\\Projects\\\\Turbovets-Coding_Challenge\" -Name | Where-Object { $_ -match '^\\\\.' })"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+services:
+  chroma:
+    image: chromadb/chroma
+    container_name: turbovets-chroma
+    ports:
+      - '8000:8000'
+    volumes:
+      - ./data/chroma:/data
+    restart: unless-stopped
